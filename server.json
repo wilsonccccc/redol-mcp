@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.zzxthy/redol-mcp",
   "title": "Redol Blind Box Knowledge Base & Media MCP",
-  "description": "Free collectible blind-box knowledge base (66 series / 664 figures: gram weights, 3D shake physics, secret odds, box-clue matching) plus optional Pro AI media watermark cleanup.",
+  "description": "Free blind-box knowledge base (66 series, 664 figures, weights, 3D shake physics) & AI media MCP.",
   "websiteUrl": "https://redol.ai/mcp-server",
   "repository": {
     "url": "https://github.com/zzxthy/redol-mcp",
