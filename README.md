@@ -2,6 +2,7 @@
 
 [![Website](https://img.shields.io/badge/Docs-redol.ai%2Fmcp--server-F97316)](https://redol.ai/mcp-server)
 [![Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-10B981)](https://redol.ai/mcp)
+[![Redol MCP connector](https://glama.ai/mcp/connectors/io.github.zzxthy/redol-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.zzxthy/redol-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 Remote Streamable HTTP [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server hosted by **[Redol](https://redol.ai)**.
